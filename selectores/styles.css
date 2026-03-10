@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background: linear-gradient(to bottom, #afb2ea, #d9e4ff);
+}
+
+h1{
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+
+}
+
+
+
+
+div{
+    background-color: rgba(177, 196, 236, 0.795);
+    margin: 20px; 
+    padding: 15;
+    border: 2px solid black;
+    border-radius: 10px;
+
+}
+
+.receta_1{
+    background-color: rgb(66, 194, 152);
+}
+
+.receta_2{
+    background-color: rgb(253, 201, 138);
+}
+
+.receta_3{
+    background-color: rgb(192, 192, 255);
+}
+
+.container_recetas{
+    background-color: rgb(191, 188, 19);
+    
+}
+
+li{
+    list-style: none;
+}
